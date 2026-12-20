@@ -12,8 +12,9 @@ The script requires a Linux machine with a Bluetooth Low Energy radio chip, a Py
 
 ## Usage
 
-Our Python script uses HCI calls to configure Bluetooth advertising. You can copy the required `ADVERTISMENT_KEY` from the app by right-clicking on your accessory and selecting _Copy advertisement key (Base64)_. Then run the script:
+1. On your Mac, open OpenHaystack and select the accessory you want to advertise, or follow [Adding a new accessory](../../README.md#usage) to create one. Right-click the accessory and choose _Copy advertisement key_ → _Base64_. This copies the accessory's public advertisement key. Its private key stays on your Mac.
+2. On your Linux device, run the following command from the directory containing `HCI.py`. Replace `<ADVERTISEMENT_KEY>` (including the angle brackets) with the Base64 value you copied:
 
-```bash
-sudo python3 HCI.py --key <ADVERTISMENT_KEY>
-```
+   ```bash
+   sudo python3 HCI.py --key <ADVERTISEMENT_KEY>
+   ```
